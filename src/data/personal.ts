@@ -60,7 +60,7 @@ export const personalInfo: PersonalInfo = {
 		},
 		{
 			label: 'DSA Problems',
-			value: '650+',
+			value: '700+',
 			suffix: 'Solved',
 		},
 		{
