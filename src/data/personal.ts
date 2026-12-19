@@ -9,7 +9,6 @@ export const personalInfo: PersonalInfo = {
 
 	role: 'Full Stack Engineer',
 
-	// Cycled through in the Hero
 	roles: ['Software Development Engineer', 'Full Stack Engineer', 'Frontend Engineer', 'Backend Engineer'],
 
 	tagline: 'Crafting fast, polished interfaces, backed by systems that scale.',
